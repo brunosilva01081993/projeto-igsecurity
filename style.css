@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+}
+
+.logo-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  z-index: 10;
+  padding-right: 10px;
+  background: #061529;
+  border: 0;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #249cff; /* Cor das linhas */
+  border-radius: 3px;
+  transition: all 0.3s ease-in-out;
+}
+
+img {
+  color: white;
+  padding: 10px;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: rgb(196, 189, 189);
+  margin-left: 15px;
+}
+
+.menu {
+  background-color: #061529;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 15px;
+  padding-left: 10px;
+}
+
+a:hover .icon {
+  stroke: #249cff;
+  transition: stroke 0.3;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  padding-right: 10px;
+
+  a {
+    text-decoration: none;
+    color: rgb(219, 218, 218);
+    height: 40px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-radius: 8px;
+    transition: 0.3;
+    padding-left: 15px;
+  }
+}
+
+a:hover {
+  background-color: #1d4983c0;
+}
+
+.status {
+  color: aliceblue;
+  font-size: 13px;
+  padding: 20px;
+  width: 240px;
+  margin-bottom: 50px;
+  line-height: 1.3;
+
+  h2 {
+    font-size: 17px;
+  }
+
+  p {
+    color: rgb(185, 187, 192);
+  }
+
+  .on {
+    color: green;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+}
+
+.bolinha {
+  width: 10px;
+  height: 10px;
+  background-color: #28a745;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.menu {
+  width: 280px;
+  transition: 0.3s;
+}
+
+.menu.recolhido {
+  width: 80px;
+}
+
+@media screen {
+}
